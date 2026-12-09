@@ -1,0 +1,29 @@
+DEKORAZÓN — TIENDA VIRTUAL
+
+ARCHIVOS
+- index.html: catálogo y tienda adaptable a celular y computadora.
+- assets/: logotipo y cinco fotografías de productos.
+
+PUBLICACIÓN EN GITHUB PAGES
+1. En el repositorio, abre Settings > Pages.
+2. En Build and deployment, elige Deploy from a branch.
+3. Selecciona la rama main y la carpeta /(root).
+4. Pulsa Save.
+La tienda estará disponible en https://rokzana.github.io/Dekorazon/ cuando GitHub termine el despliegue.
+
+CONFIGURACIÓN Y MANTENIMIENTO
+- El número de WhatsApp Business está configurado en index.html: 51923263400.
+- Los precios y existencias se editan en el arreglo products dentro de index.html.
+- Antes de publicar cambios, verifica precio, disponibilidad, acabados, medidas y condiciones de envío.
+
+PRECIOS Y STOCK INICIAL CONFIRMADOS
+- DZ-ARE-001 Flor dorada: S/ 25.00 — 5 unidades
+- DZ-ARE-002 Corazón brillante: S/ 20.00 — 10 unidades
+- DZ-ARE-003 Triple corazón: S/ 20.00 — 10 unidades
+- DZ-ARE-004 Corazón volumen: S/ 20.00 — 10 unidades
+- DZ-ARE-005 Flor nácar: S/ 25.00 — 5 unidades
+
+NOTAS
+- Los cinco nombres y descripciones son propuestas basadas en el aspecto visible de las fotografías.
+- El sitio arma el pedido y lo envía a WhatsApp; no procesa pagos ni descuenta inventario automáticamente.
+- El pago, el stock definitivo y la entrega se confirman directamente con el negocio.
